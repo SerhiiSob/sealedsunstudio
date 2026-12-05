@@ -1,8 +1,8 @@
 {
   "id": "LB-001",
-  "category": "ceiling",
+  "category": "wall",
   "available": true,
-  "name": "Arc Wall No.1",
+  "name": "",
   "photos": [
     "images/lb-001-01.webp",
     "images/lb-001-02.webp"
@@ -12,37 +12,37 @@
     "en": "Ceiling"
   },
   "desc": {
-    "uk": "Приклад опису виробу. Замініть на свій текст.",
-    "en": "Sample product description. Replace with your own text."
+    "uk": "",
+    "en": ""
   },
   "material": {
-    "uk": "Сталь, дерево",
-    "en": "Steel, wood"
+    "uk": "дуб, метал",
+    "en": "oak, metal"
   },
   "back": {
     "dimensions": {
-      "uk": "1000 × 80 × 100 мм",
-      "en": "1000 × 80 × 100 mm"
+      "uk": "100х8х10",
+      "en": "100x8x10"
     },
     "power": {
-      "uk": "DC 220-24v",
-      "en": "DC 220-24v"
+      "uk": "220-24в",
+      "en": "220-24v"
     },
     "mounting": {
-      "uk": "Прихована проводка",
-      "en": "Concealed wiring"
+      "uk": "потолочный",
+      "en": "ceiling"
     },
     "finish": {
-      "uk": "Масло",
-      "en": "Butter"
+      "uk": "натуральное",
+      "en": "natural"
     },
     "lead_time": {
-      "uk": "1 тижні",
-      "en": "1 week"
+      "uk": "2 дня",
+      "en": "2 days"
     },
     "note": {
-      "uk": "Кожен виріб — ручна робота.",
-      "en": "Every piece is handmade."
+      "uk": "",
+      "en": ""
     }
   }
 }\n
